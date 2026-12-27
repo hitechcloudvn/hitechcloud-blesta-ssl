@@ -1,0 +1,23 @@
+{
+    "version": "0.1.0",
+    "name": "HitechcloudSsl.name",
+    "description": "HitechcloudSsl.description",
+    "authors": [
+        {
+            "name": "HiTechCloud",
+            "url": "https://github.com/hitechcloudvn/hitechcloud-blesta-ssl"
+        }
+    ],
+    "service": {
+        "name_key": "hitechcloud_domain"
+    },
+    "package": {
+        "name_key": "hitechcloud_domain"
+    },
+    "module": {
+        "row": "HitechcloudSsl.module_row",
+        "rows": "HitechcloudSsl.module_row_plural",
+        "row_key": "account_name"
+    },
+    "icon": "bi-cloud"
+}
